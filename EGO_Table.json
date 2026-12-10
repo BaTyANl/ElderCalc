@@ -1643,8 +1643,6 @@
         "passiveModDynPercent": 35,
         "skillType": "Pierce",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -1661,16 +1659,14 @@
             "power": 7,
             "modDynPercent": 299,
             "offenseDefenseDiff": 8,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 7,
             "modDynPercent": 329,
             "offenseDefenseDiff": 8,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -1684,8 +1680,6 @@
         "passiveModDynPercent": 35,
         "skillType": "Pierce",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -1729,12 +1723,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -1747,8 +1735,6 @@
         "passiveModDynPercent": 35,
         "skillType": "Pierce",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -1804,16 +1790,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     }
@@ -1833,8 +1809,6 @@
         "passiveModDynPercent": 45,
         "skillType": "Pierce",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -1851,22 +1825,19 @@
             "power": -3,
             "modDynPercent": 309,
             "offenseDefenseDiff": 10,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "power": -3,
             "modDynPercent": 309,
             "offenseDefenseDiff": 10,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "power": -3,
             "modDynPercent": 339,
             "offenseDefenseDiff": 10,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -1880,8 +1851,6 @@
         "passiveModDynPercent": 45,
         "skillType": "Pierce",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -1939,12 +1908,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -1957,8 +1920,6 @@
         "passiveModDynPercent": 45,
         "skillType": "Pierce",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -2034,6 +1995,245 @@
               }
             ]
           }
+        ]
+      }
+    }
+  },
+  {
+    "Danger Level": "WAW",
+    "Sinner": "Hong Lu",
+    "Type": "Awakening",
+    "Name": "Tears of The Tarnished Blood",
+    "Sin Cost": 7,
+    "1T Damage": {
+      "damage": 382,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 6,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 145,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 145,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 145,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 145,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "2T Damage": {
+      "damage": 732,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 6,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 135,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 135,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 135,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 135,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 135,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 135,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 135,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 135,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "3T Damage": {
+      "damage": 1050,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 6,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 125,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 125,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 125,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 125,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 125,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 125,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 125,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 125,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 125,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 125,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 125,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 125,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          }
         ],
         "targets": [
           {
@@ -2042,6 +2242,3421 @@
           },
           {
             "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "7T Damage": {
+      "damage": 2009,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 6,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 85,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 85,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 85,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 85,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 85,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "Max Damage": {
+      "damage": 2730,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 7,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 69,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 10,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 9",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 10",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 69,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 10,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 9",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 10",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 69,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 10,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 9",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 10",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 8,
+            "modDynPercent": 69,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 10,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 9",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 10",
+                "modDynPercent": 69,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 8",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 9",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 10",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "Danger Level": "WAW",
+    "Sinner": "Hong Lu",
+    "Type": "Corrosion",
+    "Name": "Tears of The Tarnished Blood",
+    "Sin Cost": 12,
+    "1T Damage": {
+      "damage": 148,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -2,
+            "modDynPercent": 110,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "power": -2,
+            "modDynPercent": 110,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "power": -2,
+            "modDynPercent": 110,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "power": -2,
+            "modDynPercent": 110,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "2T Damage": {
+      "damage": 288,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -2,
+            "modDynPercent": 100,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 100,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 100,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 100,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 100,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 100,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 100,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 100,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "3T Damage": {
+      "damage": 408,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -2,
+            "modDynPercent": 90,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 90,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 90,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 90,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "7T Damage": {
+      "damage": 756,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -2,
+            "modDynPercent": 50,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 50,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 50,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 50,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 50,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "Max Damage": {
+      "damage": 828,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -2,
+            "modDynPercent": 30,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 9,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 9",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 30,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 9,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 9",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 30,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 9,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 9",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -2,
+            "modDynPercent": 30,
+            "offenseDefenseDiff": 11,
+            "hasCrit": true,
+            "weight": 9,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 9",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 11,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 8",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 9",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "Danger Level": "WAW",
+    "Sinner": "Ishmael",
+    "Type": "Awakening",
+    "Name": "Tears of The Tarnished Blood",
+    "Sin Cost": 4,
+    "1T Damage": {
+      "damage": 196,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 10,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 190,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 290,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "2T Damage": {
+      "damage": 362,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 10,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 165,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 165,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 265,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 265,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "3T Damage": {
+      "damage": 504,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 10,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 140,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 240,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 240,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 240,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "7T Damage": {
+      "damage": 784,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 10,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 40,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 140,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "Max Damage": {
+      "damage": 784,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 10,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 40,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 40,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 140,
+            "offenseDefenseDiff": 5,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 5,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "Danger Level": "WAW",
+    "Sinner": "Ishmael",
+    "Type": "Corrosion",
+    "Name": "Tears of The Tarnished Blood",
+    "Sin Cost": 15,
+    "1T Damage": {
+      "damage": 311,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 16,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "bonuses": [
+          {
+            "kind": "Percent",
+            "target": "Gluttony",
+            "values": [
+              0,
+              0,
+              20
+            ]
+          }
+        ],
+        "coins": [
+          {
+            "power": -3,
+            "modDynPercent": 265,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "power": -3,
+            "modDynPercent": 265,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 5,
+            "modDynPercent": 315,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "2T Damage": {
+      "damage": 586,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 16,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "bonuses": [
+          {
+            "kind": "Percent",
+            "target": "Gluttony",
+            "values": [
+              0,
+              0,
+              20
+            ]
+          }
+        ],
+        "coins": [
+          {
+            "power": -3,
+            "modDynPercent": 240,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 240,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -3,
+            "modDynPercent": 240,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 240,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 5,
+            "modDynPercent": 290,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 290,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "3T Damage": {
+      "damage": 813,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 16,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "bonuses": [
+          {
+            "kind": "Percent",
+            "target": "Gluttony",
+            "values": [
+              0,
+              0,
+              20
+            ]
+          }
+        ],
+        "coins": [
+          {
+            "power": -3,
+            "modDynPercent": 215,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 215,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 215,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -3,
+            "modDynPercent": 215,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 215,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 215,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 5,
+            "modDynPercent": 265,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 265,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 265,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "7T Damage": {
+      "damage": 1323,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 16,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "bonuses": [
+          {
+            "kind": "Percent",
+            "target": "Gluttony",
+            "values": [
+              0,
+              0,
+              20
+            ]
+          }
+        ],
+        "coins": [
+          {
+            "power": -3,
+            "modDynPercent": 115,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -3,
+            "modDynPercent": 115,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 115,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 5,
+            "modDynPercent": 165,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 165,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 165,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 165,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 165,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 165,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 165,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "Max Damage": {
+      "damage": 1368,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 16,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "bonuses": [
+          {
+            "kind": "Percent",
+            "target": "Gluttony",
+            "values": [
+              0,
+              0,
+              20
+            ]
+          }
+        ],
+        "coins": [
+          {
+            "power": -3,
+            "modDynPercent": 90,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 8,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -3,
+            "modDynPercent": 90,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 8,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 90,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 5,
+            "modDynPercent": 140,
+            "offenseDefenseDiff": 7,
+            "hasCrit": true,
+            "weight": 8,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 8",
+                "modDynPercent": 140,
+                "offenseDefenseDiff": 7,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 8",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "Danger Level": "WAW",
+    "Sinner": "Sinclair",
+    "Type": "Awakening",
+    "Name": "Tears of The Tarnished Blood",
+    "Sin Cost": 10,
+    "1T Damage": {
+      "damage": 271,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 8,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 90,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 170,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 190,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "2T Damage": {
+      "damage": 522,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 8,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 80,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 80,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 160,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 160,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 180,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 180,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "3T Damage": {
+      "damage": 750,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 8,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 70,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 70,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 70,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 150,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 150,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 150,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 170,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 170,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 170,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "7T Damage": {
+      "damage": 1463,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 8,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 30,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 110,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 130,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "Max Damage": {
+      "damage": 1463,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 8,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 30,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 110,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 9,
+            "modDynPercent": 130,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "Danger Level": "WAW",
+    "Sinner": "Sinclair",
+    "Type": "Corrosion",
+    "Name": "Tears of The Tarnished Blood",
+    "Sin Cost": 15,
+    "1T Damage": {
+      "damage": 228,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 22,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -8,
+            "modDynPercent": 90,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "power": -8,
+            "modDynPercent": 170,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "power": -8,
+            "modDynPercent": 190,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "2T Damage": {
+      "damage": 438,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 22,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -8,
+            "modDynPercent": 80,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 80,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -8,
+            "modDynPercent": 160,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 160,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -8,
+            "modDynPercent": 180,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 180,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "3T Damage": {
+      "damage": 630,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 22,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -8,
+            "modDynPercent": 70,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 70,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 70,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -8,
+            "modDynPercent": 150,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 150,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 150,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -8,
+            "modDynPercent": 170,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 170,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 170,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "7T Damage": {
+      "damage": 1211,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 22,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -8,
+            "modDynPercent": 30,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -8,
+            "modDynPercent": 110,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -8,
+            "modDynPercent": 130,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "Max Damage": {
+      "damage": 1211,
+      "type": "Pierce",
+      "sin": "Gluttony",
+      "setup": {
+        "baseRoll": 22,
+        "skillType": "Pierce",
+        "skillSin": "Gluttony",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -8,
+            "modDynPercent": 30,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 30,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -8,
+            "modDynPercent": 110,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 110,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -8,
+            "modDynPercent": 130,
+            "offenseDefenseDiff": 6,
+            "hasCrit": true,
+            "weight": 7,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 4",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 5",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 6",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 7",
+                "modDynPercent": 130,
+                "offenseDefenseDiff": 6,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 4",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 5",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 6",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 7",
             "timeMoratoriumStacks": 1
           }
         ]
