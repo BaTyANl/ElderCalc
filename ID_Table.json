@@ -13,22 +13,18 @@
         "passiveModDynPercent": 20,
         "skillType": "Slash",
         "skillSin": "Envy",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
             "power": 6,
             "offenseDefenseDiff": 8,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 6,
             "offenseDefenseDiff": 8,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -42,8 +38,6 @@
         "passiveModDynPercent": 20,
         "skillType": "Slash",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -61,35 +55,31 @@
             "active": true,
             "power": 6,
             "offenseDefenseDiff": 9,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 6,
             "offenseDefenseDiff": 9,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 6,
             "offenseDefenseDiff": 9,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 6,
             "offenseDefenseDiff": 9,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
     },
     "S3-1": {
-      "damage": 185,
+      "damage": 188,
       "type": "Slash",
       "sin": "Pride",
       "setup": {
@@ -97,8 +87,6 @@
         "passiveModDynPercent": 20,
         "skillType": "Slash",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -116,33 +104,29 @@
             "active": true,
             "power": 5,
             "modDynPercent": 30,
-            "offenseDefenseDiff": 9,
-            "hasCrit": true,
-            "weight": 1
+            "offenseDefenseDiff": 10,
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 30,
-            "offenseDefenseDiff": 9,
-            "hasCrit": true,
-            "weight": 1
+            "offenseDefenseDiff": 10,
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 30,
-            "offenseDefenseDiff": 9,
-            "hasCrit": true,
-            "weight": 1
+            "offenseDefenseDiff": 10,
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 30,
-            "offenseDefenseDiff": 9,
-            "hasCrit": true,
-            "weight": 1
+            "offenseDefenseDiff": 10,
+            "hasCrit": true
           }
         ]
       }
@@ -156,8 +140,6 @@
         "passiveModDynPercent": 20,
         "skillType": "Slash",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -177,40 +159,35 @@
             "power": 5,
             "modDynPercent": 60,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 60,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 60,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 60,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 60,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -230,24 +207,20 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Lust",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
             "power": 5,
             "modDynPercent": 50,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 70,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -261,40 +234,34 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
             "power": 5,
             "modDynPercent": 40,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 40,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 40,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 35,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -308,8 +275,6 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -327,24 +292,21 @@
             "power": 7,
             "modDynPercent": 20,
             "offenseDefenseDiff": 5,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 7,
             "modDynPercent": 20,
             "offenseDefenseDiff": 5,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 7,
             "modDynPercent": 160,
             "offenseDefenseDiff": 5,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -358,8 +320,6 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "resistances": {
           "Slash": 1.5
         },
@@ -378,8 +338,7 @@
             "power": 14,
             "modDynPercent": 240,
             "offenseDefenseDiff": 6,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -393,8 +352,6 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -412,16 +369,14 @@
             "power": 8,
             "modDynPercent": 100,
             "offenseDefenseDiff": 6,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 8,
             "modDynPercent": 100,
             "offenseDefenseDiff": 6,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
@@ -429,8 +384,7 @@
             "modDynPercent": 160,
             "offenseDefenseDiff": 6,
             "hasCrit": true,
-            "critPercent": 70,
-            "weight": 1
+            "critPercent": 70
           }
         ]
       }
@@ -450,24 +404,20 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Lust",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
             "power": 5,
             "modDynPercent": 50,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 70,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -481,40 +431,34 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
             "power": 5,
             "modDynPercent": 40,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 40,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 40,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 35,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -528,8 +472,6 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "resistances": {
           "Slash": 1.5
         },
@@ -564,16 +506,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -587,8 +519,6 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "resistances": {
           "Slash": 1.5
         },
@@ -624,16 +554,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -646,8 +566,6 @@
         "passiveModDynPercent": 10,
         "skillType": "Slash",
         "skillSin": "Pride",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -726,16 +644,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
