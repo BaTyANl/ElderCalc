@@ -2013,40 +2013,34 @@
         "baseRoll": 6,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
             "power": 8,
             "modDynPercent": 145,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 8,
             "modDynPercent": 145,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 8,
             "modDynPercent": 145,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 8,
             "modDynPercent": 145,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -2059,8 +2053,6 @@
         "baseRoll": 6,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -2125,12 +2117,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -2143,8 +2129,6 @@
         "baseRoll": 6,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -2233,16 +2217,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -2255,8 +2229,6 @@
         "baseRoll": 6,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -2441,32 +2413,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -2479,8 +2425,6 @@
         "baseRoll": 7,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -2737,44 +2681,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 8",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 9",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 10",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -2794,36 +2700,30 @@
         "baseRoll": 12,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -2,
             "modDynPercent": 110,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "power": -2,
             "modDynPercent": 110,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "power": -2,
             "modDynPercent": 110,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "power": -2,
             "modDynPercent": 110,
             "offenseDefenseDiff": 11,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -2836,8 +2736,6 @@
         "baseRoll": 12,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -2,
@@ -2898,12 +2796,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -2916,8 +2808,6 @@
         "baseRoll": 12,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -2,
@@ -3002,16 +2892,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -3024,8 +2904,6 @@
         "baseRoll": 12,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -2,
@@ -3206,32 +3084,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -3244,8 +3096,6 @@
         "baseRoll": 12,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -2,
@@ -3474,40 +3324,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 8",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 9",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -3527,24 +3343,20 @@
         "baseRoll": 10,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
             "power": 6,
             "modDynPercent": 190,
             "offenseDefenseDiff": 5,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 9,
             "modDynPercent": 290,
             "offenseDefenseDiff": 5,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -3557,8 +3369,6 @@
         "baseRoll": 10,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -3592,12 +3402,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -3609,8 +3413,6 @@
         "baseRoll": 10,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -3656,16 +3458,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -3677,8 +3469,6 @@
         "baseRoll": 10,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -3771,32 +3561,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -3809,8 +3573,6 @@
         "baseRoll": 10,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -3903,32 +3665,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -3948,8 +3684,6 @@
         "baseRoll": 16,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -3966,23 +3700,20 @@
             "power": -3,
             "modDynPercent": 265,
             "offenseDefenseDiff": 7,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "power": -3,
             "modDynPercent": 265,
             "offenseDefenseDiff": 7,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 5,
             "modDynPercent": 315,
             "offenseDefenseDiff": 7,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -3995,8 +3726,6 @@
         "baseRoll": 16,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -4055,12 +3784,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -4072,8 +3795,6 @@
         "baseRoll": 16,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -4150,16 +3871,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -4171,8 +3882,6 @@
         "baseRoll": 16,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -4321,32 +4030,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -4358,8 +4041,6 @@
         "baseRoll": 16,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "bonuses": [
           {
             "kind": "Percent",
@@ -4526,36 +4207,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 8",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     }
@@ -4574,32 +4225,27 @@
         "baseRoll": 8,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
             "power": 9,
             "modDynPercent": 90,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 9,
             "modDynPercent": 170,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "active": true,
             "power": 9,
             "modDynPercent": 190,
             "offenseDefenseDiff": 4,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -4612,8 +4258,6 @@
         "baseRoll": 8,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -4663,12 +4307,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -4680,8 +4318,6 @@
         "baseRoll": 8,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -4749,16 +4385,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -4770,8 +4396,6 @@
         "baseRoll": 8,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -4910,32 +4534,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -4948,8 +4546,6 @@
         "baseRoll": 8,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "active": true,
@@ -5088,32 +4684,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -5133,29 +4703,24 @@
         "baseRoll": 22,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -8,
             "modDynPercent": 90,
             "offenseDefenseDiff": 6,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "power": -8,
             "modDynPercent": 170,
             "offenseDefenseDiff": 6,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           },
           {
             "power": -8,
             "modDynPercent": 190,
             "offenseDefenseDiff": 6,
-            "hasCrit": true,
-            "weight": 1
+            "hasCrit": true
           }
         ]
       }
@@ -5168,8 +4733,6 @@
         "baseRoll": 22,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -8,
@@ -5216,12 +4779,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -5233,8 +4790,6 @@
         "baseRoll": 22,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -8,
@@ -5299,16 +4854,6 @@
               }
             ]
           }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          }
         ]
       }
     },
@@ -5320,8 +4865,6 @@
         "baseRoll": 22,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -8,
@@ -5457,32 +5000,6 @@
                 "hasCrit": true
               }
             ]
-          }
-        ],
-        "targets": [
-          {
-            "name": "Subtarget 2",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 3",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 4",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 5",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 6",
-            "timeMoratoriumStacks": 1
-          },
-          {
-            "name": "Subtarget 7",
-            "timeMoratoriumStacks": 1
           }
         ]
       }
@@ -5495,8 +5012,6 @@
         "baseRoll": 22,
         "skillType": "Pierce",
         "skillSin": "Gluttony",
-        "clashCount": 0,
-        "timeMoratoriumStacks": 1,
         "coins": [
           {
             "power": -8,
@@ -5633,6 +5148,190 @@
               }
             ]
           }
+        ]
+      }
+    }
+  },
+  {
+    "Danger Level": "HE",
+    "Sinner": "Don Quixote",
+    "Type": "Awakening",
+    "Name": "TV Special: Christmas Shift",
+    "Sin Cost": 8,
+    "1T Damage": {
+      "damage": 162,
+      "type": "Blunt",
+      "sin": "Pride",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Blunt",
+        "skillSin": "Pride",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 66,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 66,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 186,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "2T Damage": {
+      "damage": 237,
+      "type": "Blunt",
+      "sin": "Pride",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Blunt",
+        "skillSin": "Pride",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 66,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 66,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 186,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "3T Damage": {
+      "damage": 312,
+      "type": "Blunt",
+      "sin": "Pride",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Blunt",
+        "skillSin": "Pride",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 66,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 66,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 186,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
+          }
         ],
         "targets": [
           {
@@ -5642,21 +5341,370 @@
           {
             "name": "Subtarget 3",
             "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "Max Damage": {
+      "damage": 312,
+      "type": "Blunt",
+      "sin": "Pride",
+      "setup": {
+        "baseRoll": 12,
+        "skillType": "Blunt",
+        "skillSin": "Pride",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 66,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
           },
           {
-            "name": "Subtarget 4",
+            "active": true,
+            "power": 4,
+            "modDynPercent": 66,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 186,
+            "offenseDefenseDiff": 2,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "offenseDefenseDiff": 2,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
             "timeMoratoriumStacks": 1
           },
           {
-            "name": "Subtarget 5",
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "Danger Level": "HE",
+    "Sinner": "Don Quixote",
+    "Type": "Corrosion",
+    "Name": "TV Special: Christmas Shift",
+    "Sin Cost": 12,
+    "1T Damage": {
+      "damage": 216,
+      "type": "Blunt",
+      "sin": "Pride",
+      "setup": {
+        "baseRoll": 24,
+        "skillType": "Blunt",
+        "skillSin": "Pride",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -4,
+            "modDynPercent": 86,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "power": -4,
+            "modDynPercent": 86,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 1
+          },
+          {
+            "power": -4,
+            "modDynPercent": 206,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "2T Damage": {
+      "damage": 330,
+      "type": "Blunt",
+      "sin": "Pride",
+      "setup": {
+        "baseRoll": 24,
+        "skillType": "Blunt",
+        "skillSin": "Pride",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -4,
+            "modDynPercent": 86,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -4,
+            "modDynPercent": 86,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -4,
+            "modDynPercent": 206,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 2,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "3T Damage": {
+      "damage": 444,
+      "type": "Blunt",
+      "sin": "Pride",
+      "setup": {
+        "baseRoll": 24,
+        "skillType": "Blunt",
+        "skillSin": "Pride",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -4,
+            "modDynPercent": 86,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -4,
+            "modDynPercent": 86,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -4,
+            "modDynPercent": 206,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
             "timeMoratoriumStacks": 1
           },
           {
-            "name": "Subtarget 6",
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "Max Damage": {
+      "damage": 444,
+      "type": "Blunt",
+      "sin": "Pride",
+      "setup": {
+        "baseRoll": 24,
+        "skillType": "Blunt",
+        "skillSin": "Pride",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "power": -4,
+            "modDynPercent": 86,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -4,
+            "modDynPercent": 86,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          },
+          {
+            "power": -4,
+            "modDynPercent": 206,
+            "offenseDefenseDiff": 4,
+            "hasCrit": true,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 4,
+                "hasCrit": true
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
             "timeMoratoriumStacks": 1
           },
           {
-            "name": "Subtarget 7",
+            "name": "Subtarget 3",
             "timeMoratoriumStacks": 1
           }
         ]

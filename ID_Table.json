@@ -25152,5 +25152,321 @@
         ]
       }
     }
+  },
+  {
+    "Rarity": "000",
+    "Sinner": "Ishmael",
+    "ID Name": "Haute Couture::Le Noir B2F Dyehouse",
+    "S1-1": {
+      "damage": 59,
+      "type": "Blunt",
+      "sin": "Wrath",
+      "setup": {
+        "baseRoll": 5,
+        "passiveModDynPercent": 20,
+        "skillType": "Blunt",
+        "skillSin": "Wrath",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 3,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 3,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 3,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "S2-1": {
+      "damage": 96,
+      "type": "Blunt",
+      "sin": "Lust",
+      "setup": {
+        "baseRoll": 6,
+        "passiveModDynPercent": 20,
+        "skillType": "Blunt",
+        "skillSin": "Lust",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 40,
+            "offenseDefenseDiff": 4,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 40,
+            "offenseDefenseDiff": 4,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 40,
+            "offenseDefenseDiff": 4,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "S3-1": {
+      "damage": 194,
+      "type": "Blunt",
+      "sin": "Sloth",
+      "setup": {
+        "baseRoll": 5,
+        "passiveModDynPercent": 20,
+        "skillType": "Blunt",
+        "skillSin": "Sloth",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 80,
+            "offenseDefenseDiff": 5,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 80,
+            "offenseDefenseDiff": 5,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 80,
+            "offenseDefenseDiff": 5,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 10,
+            "modDynPercent": 80,
+            "offenseDefenseDiff": 5,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "C-1": {
+      "damage": 35,
+      "type": "Blunt",
+      "sin": "Sloth",
+      "setup": {
+        "baseRoll": 5,
+        "passiveModDynPercent": 20,
+        "skillType": "Blunt",
+        "skillSin": "Sloth",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "offenseDefenseDiff": 2,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "offenseDefenseDiff": 2,
+            "weight": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "Rarity": "000",
+    "Sinner": "Ishmael",
+    "ID Name": "Haute Couture::Le Noir B2F Dyehouse (aoe)",
+    "S1-1": {
+      "damage": 59,
+      "type": "Blunt",
+      "sin": "Wrath",
+      "setup": {
+        "baseRoll": 5,
+        "passiveModDynPercent": 20,
+        "skillType": "Blunt",
+        "skillSin": "Wrath",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 3,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 3,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 4,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 3,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "S2-1": {
+      "damage": 96,
+      "type": "Blunt",
+      "sin": "Lust",
+      "setup": {
+        "baseRoll": 6,
+        "passiveModDynPercent": 20,
+        "skillType": "Blunt",
+        "skillSin": "Lust",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 40,
+            "offenseDefenseDiff": 4,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 40,
+            "offenseDefenseDiff": 4,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 40,
+            "offenseDefenseDiff": 4,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    "S3-1": {
+      "damage": 240,
+      "type": "Blunt",
+      "sin": "Sloth",
+      "setup": {
+        "baseRoll": 5,
+        "passiveModDynPercent": 20,
+        "skillType": "Blunt",
+        "skillSin": "Sloth",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 5,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 5,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 5,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 10,
+            "modDynPercent": 20,
+            "offenseDefenseDiff": 5,
+            "weight": 3,
+            "subtargets": [
+              {
+                "name": "Subtarget 2",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 5
+              },
+              {
+                "name": "Subtarget 3",
+                "modDynPercent": 20,
+                "offenseDefenseDiff": 5
+              }
+            ]
+          }
+        ],
+        "targets": [
+          {
+            "name": "Subtarget 2",
+            "timeMoratoriumStacks": 1
+          },
+          {
+            "name": "Subtarget 3",
+            "timeMoratoriumStacks": 1
+          }
+        ]
+      }
+    },
+    "C-1": {
+      "damage": 35,
+      "type": "Blunt",
+      "sin": "Sloth",
+      "setup": {
+        "baseRoll": 5,
+        "passiveModDynPercent": 20,
+        "skillType": "Blunt",
+        "skillSin": "Sloth",
+        "clashCount": 0,
+        "timeMoratoriumStacks": 1,
+        "coins": [
+          {
+            "active": true,
+            "power": 6,
+            "offenseDefenseDiff": 2,
+            "weight": 1
+          },
+          {
+            "active": true,
+            "power": 6,
+            "offenseDefenseDiff": 2,
+            "weight": 1
+          }
+        ]
+      }
+    }
   }
 ]
